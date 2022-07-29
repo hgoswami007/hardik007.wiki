@@ -1,12 +1,12 @@
 # hardik007
-<h1 align="center">Hi 👋, I'm Hardik Goswami</h1>
-<h3 align="center">I'm a Data Science Enthusiast👨‍💻</h3>
-<h6 align="left">🏅 I recently completed my Data Science studies from iNeuron.ai</br>
-🎓 I have completed my B.E from GTU</br>
-⏳ I am constantly learning and keep myself updated with the latest technologies in AI.</br>
-🤔 My interests are in Data Science, Web Development and in Embedded Systems.</br>
-💬 Ask me about anything, I am happy to help.</br>
-📫 Please email via hardikgoswami9060@gmail.com to reach me.</br>
+<h1 align="center">Hi 👋, I'm Hardik Goswami</h1><br>
+<h3 align="center">I'm a Data Science Enthusiast👨‍💻</h3><br>
+<h6 align="left">🏅 I recently completed my Data Science studies from iNeuron.ai<br>
+🎓 I have completed my B.E from GTU<br>
+⏳ I am constantly learning and keep myself updated with the latest technologies in AI.<br>
+🤔 My interests are in Data Science, Web Development and in Embedded Systems.<br>
+💬 Ask me about anything, I am happy to help.<br>
+📫 Please email via hardikgoswami9060@gmail.com to reach me.<br>
 
 
 <h4 align="left">Languages:</h4>
